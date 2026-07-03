@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  static const Color mahindraRed = Color(0xFFD20A15);
+  static const Color mahindraRed = Color(0xFFDD052B);
   static const Color backgroundColor = Color(0xFFF5F5F7);
   static const Color cardColor = Colors.white;
 
